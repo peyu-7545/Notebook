@@ -61,16 +61,12 @@ $` 1 `$ の原始 $` n `$ 乗根の一つを $` \xi_n `$ と表すと, 全ての
 ここで, $` P(\xi_{2^n}^m) `$, $` P(-\xi_{2^n}^m) `$ は次のようになる,
 
 $$
-    \begin{align*}
-        P(\xi_{2^n}^m)
-        &= \mathrm{Even}((\xi_{2^n}^m)^2) + \xi_{2^n}^m \mathrm{Odd}((\xi_{2^n}^m)^2) \\
-        &= \mathrm{Even}(\xi_{2^{n-1}}^m) + \xi_{2^n}^m \mathrm{Odd}(\xi_{2^{n-1}}^m)
-    \end{align*} \\
-    \begin{align*}
-        P(-\xi_{2^n}^m) = P(\xi_{2^n}^{m+2^{n-1}})
-        &= \mathrm{Even}((-\xi_{2^n}^m)^2) - \xi_{2^n}^m \mathrm{Odd}((-\xi_{2^n}^m)^2) \\
-        &= \mathrm{Even}(\xi_{2^{n-1}}^m) - \xi_{2^n}^m \mathrm{Odd}(\xi_{2^{n-1}}^m)
-    \end{align*}
+\begin{aligned}
+P(\xi_{2^n}^m) &= \mathrm{Even}((\xi_{2^n}^m)^2) + \xi_{2^n}^m \mathrm{Odd}((\xi_{2^n}^m)^2) \\
+&= \mathrm{Even}(\xi_{2^{n-1}}^m) + \xi_{2^n}^m \mathrm{Odd}(\xi_{2^{n-1}}^m) \\[1em]
+P(-\xi_{2^n}^m) = P(\xi_{2^n}^{m+2^{n-1}}) &= \mathrm{Even}((-\xi_{2^n}^m)^2) - \xi_{2^n}^m \mathrm{Odd}((-\xi_{2^n}^m)^2) \\
+&= \mathrm{Even}(\xi_{2^{n-1}}^m) - \xi_{2^n}^m \mathrm{Odd}(\xi_{2^{n-1}}^m)
+\end{aligned}
 $$
 
 $` P(\xi_{2^n}^m) `$ を求めるついでに $` P(-\xi_{2^n}^m) `$ も求めることができる.  
