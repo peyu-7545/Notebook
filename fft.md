@@ -63,7 +63,7 @@ $` 1 `$ の原始 $` n `$ 乗根の一つを $` \xi_n `$ と表すと, 全ての
 $$
 \begin{aligned}
 P(\xi_{2^n}^m) &= \mathrm{Even}((\xi_{2^n}^m)^2) + \xi_{2^n}^m \mathrm{Odd}((\xi_{2^n}^m)^2) \\
-&= \mathrm{Even}(\xi_{2^{n-1}}^m) + \xi_{2^n}^m \mathrm{Odd}(\xi_{2^{n-1}}^m) \\[1em]
+&= \mathrm{Even}(\xi_{2^{n-1}}^m) + \xi_{2^n}^m \mathrm{Odd}(\xi_{2^{n-1}}^m) \\
 P(-\xi_{2^n}^m) = P(\xi_{2^n}^{m+2^{n-1}}) &= \mathrm{Even}((-\xi_{2^n}^m)^2) - \xi_{2^n}^m \mathrm{Odd}((-\xi_{2^n}^m)^2) \\
 &= \mathrm{Even}(\xi_{2^{n-1}}^m) - \xi_{2^n}^m \mathrm{Odd}(\xi_{2^{n-1}}^m)
 \end{aligned}
